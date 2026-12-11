@@ -10,16 +10,23 @@
 
 Ask an AI to "make a page that explains X" and you usually get a long column of steps, tables and paragraphs. naruhodo is a skill that makes the agent build an explainer page where diagrams do the talking, so readers get it at a glance. *Naruhodo* is Japanese for "I see!"
 
-The image above shows two pages Claude Code made from the same request: "Make an HTML page that explains how Furusato Nozei (Japan's hometown tax donation) works to someone who has never heard of it." The left page was made without any skill, the right one with `/naruhodo` in front of the request. Both ran on a Claude Code with an empty CLAUDE.md, no memory and no settings, on Opus 5.5 with high effort.
+The image above shows two pages Claude Code made from the same request: "Make an HTML page that explains the difference between ChatGPT, Claude and Gemini to someone who has never used them." The left page was made without any skill, the right one with `/naruhodo` in front of the request. Both ran on a Claude Code with an empty CLAUDE.md, no memory and no settings, on Opus 5.5 with high effort.
 
 | | No skill | naruhodo |
 |---|---:|---:|
-| Diagrams and charts | 1 | 7 |
-| Real assets (logos, forms, site screenshots) | 0 | 6 |
-| Source links | 1 | 15 |
-| Time to build | 2 min 20 s | 15 min |
+| Diagrams and charts | 0 | 4 |
+| Real assets (official logos, product screenshots) | 0 | 5 |
+| Source links | 0 | 15 |
+| Characters of text | 2,356 | 1,830 |
+| Time to build | 1 min 57 s | 10 min 31 s |
 
 naruhodo takes longer because it collects real assets and checks the rendered page. Diagrams were counted by eye.
+
+Here are the parts of both pages that explain the same thing, how the three companies differ:
+
+<p align="center">
+  <img src="./assets/same-topic.png" alt="The same topic on both pages. Left: text cards. Right: a timeline of the companies and a chart of users." width="720">
+</p>
 
 ## What naruhodo makes the agent do
 
