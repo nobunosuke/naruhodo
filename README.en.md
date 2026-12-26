@@ -79,3 +79,9 @@ When installed as a plugin, call it as `/naruhodo:naruhodo`. It builds a Claude 
 ## License
 
 [MIT](./LICENSE)
+
+## Data and external sites
+
+naruhodo instructs the host environment to seek materials such as images and logos from external sources. Destinations are not fixed: search services and source sites, including official websites, depend on the environment and the request. Searches and site visits may send search terms, URLs (which may include information derived from the input), IP addresses and other connection information to those services. If a generated page references external resources, displaying it may also create connections.
+
+The skill does not use a maintainer-operated server. See the [Privacy Policy](./PRIVACY.md) for details.
