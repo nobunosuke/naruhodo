@@ -6,5 +6,6 @@
   "author": { "name": "nobunosuke" },
   "homepage": "https://github.com/nobunosuke/naruhodo",
   "repository": "https://github.com/nobunosuke/naruhodo",
-  "license": "MIT"
+  "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/nobunosuke/naruhodo/blob/main/PRIVACY.md"
 }
